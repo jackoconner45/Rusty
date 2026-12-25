@@ -1,0 +1,40 @@
+{
+	"width": 44,
+	"root": {
+		"type": "v-stack",
+		"gap": 1,
+		"children": [
+			{
+				"type": "select-list",
+				"items": [
+					{ "value": "a", "label": "Alpha", "description": "First choice" },
+					{ "value": "b", "label": "Beta", "description": "Second choice" }
+				],
+				"maxVisible": 5,
+				"selectedIndex": 1,
+				"theme": {
+					"selectedPrefix": { "fg": "#00afff", "bold": true },
+					"selectedText": { "fg": "#ffd700", "bold": true },
+					"description": { "dim": true, "italic": true },
+					"scrollInfo": { "dim": true },
+					"noMatch": { "fg": "#ff5f5f" }
+				}
+			},
+			{
+				"type": "settings-list",
+				"items": [
+					{ "id": "one", "label": "One", "currentValue": "1", "description": "The first setting" },
+					{ "id": "two", "label": "Two", "currentValue": "2" }
+				],
+				"maxVisible": 2,
+				"theme": {
+					"label": { "bold": true },
+					"value": { "fg": "#00ff00" },
+					"description": { "dim": true },
+					"cursor": "> ",
+					"hint": { "dim": true }
+				}
+			}
+		]
+	}
+}

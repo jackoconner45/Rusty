@@ -1,0 +1,12 @@
+{
+	"width": 40,
+	"root": {
+		"type": "v-stack",
+		"gap": 0,
+		"children": [
+			{ "type": "loader", "message": "Loading resources...", "spinnerStyle": { "fg": "#00d7ff" }, "messageStyle": { "dim": true } },
+			{ "type": "loader", "message": "Verbatim frame", "indicator": { "frames": ["*", "+"] }, "messageStyle": { "fg": 13 } },
+			{ "type": "loader", "message": "Hidden indicator", "indicator": { "frames": [] } }
+		]
+	}
+}

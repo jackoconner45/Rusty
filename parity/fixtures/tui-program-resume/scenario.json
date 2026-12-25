@@ -1,0 +1,26 @@
+{
+	"width": 40,
+	"root": {
+		"type": "v-stack",
+		"gap": 0,
+		"children": [
+			{
+				"type": "program-resume",
+				"argv": ["nvim", "note.md"],
+				"cwd": "/tmp/work",
+				"sender": { "token": "secret-token", "pid": 1234, "time": 1700000000 }
+			},
+			{
+				"type": "program-resume",
+				"argv": ["sh", "-lc", "nvim"],
+				"sender": { "token": "secret-token", "pid": 1234, "time": 1700000000 }
+			},
+			{
+				"type": "program-resume",
+				"argv": ["nvim"],
+				"sender": { "token": "secret-token", "pid": 1234, "time": 1700000000 },
+				"clear": true
+			}
+		]
+	}
+}

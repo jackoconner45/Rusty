@@ -1,0 +1,58 @@
+{
+  "mode": "terminal",
+  "columns": 30,
+  "rows": 6,
+  "operations": [
+    {
+      "op": "add",
+      "id": "a",
+      "component": {
+        "type": "text",
+        "text": "alpha"
+      }
+    },
+    {
+      "op": "force-render"
+    },
+    {
+      "op": "set-text",
+      "id": "a",
+      "text": "alpha updated"
+    },
+    {
+      "op": "force-render"
+    },
+    {
+      "op": "resize",
+      "columns": 16,
+      "rows": 4
+    },
+    {
+      "op": "force-render"
+    },
+    {
+      "op": "add",
+      "id": "b",
+      "component": {
+        "type": "text",
+        "text": "beta line",
+        "style": {
+          "fg": "#ff0000"
+        }
+      }
+    },
+    {
+      "op": "force-render"
+    },
+    {
+      "op": "remove",
+      "id": "a"
+    },
+    {
+      "op": "force-render"
+    },
+    {
+      "op": "stop"
+    }
+  ]
+}

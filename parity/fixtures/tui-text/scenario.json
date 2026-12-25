@@ -1,0 +1,18 @@
+{
+	"width": 40,
+	"root": {
+		"type": "v-stack",
+		"children": [
+			{
+				"type": "text",
+				"text": "Hello world this is a long line that must wrap around the width",
+				"paddingX": 1,
+				"paddingY": 1,
+				"style": { "fg": "#ff8800", "bold": true }
+			},
+			{ "type": "text", "text": "dim and italic", "style": { "dim": true, "italic": true } },
+			{ "type": "text", "text": "underlined link", "style": { "underline": true, "fg": 4 } },
+			{ "type": "text", "text": "inverse block", "style": { "inverse": true } }
+		]
+	}
+}

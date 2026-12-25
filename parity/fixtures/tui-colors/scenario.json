@@ -1,0 +1,12 @@
+{
+  "width": 28,
+  "root": {
+    "type": "v-stack",
+    "children": [
+      { "type": "text", "text": "oklch accent", "paddingX": 0, "paddingY": 0, "style": { "fg": "oklch(70% 0.12 220)" } },
+      { "type": "text", "text": "okhsl accent", "paddingX": 0, "paddingY": 0, "style": { "fg": "okhsl(250 60% 55%)" } },
+      { "type": "text", "text": "indexed", "paddingX": 0, "paddingY": 0, "style": { "fg": 13, "bg": "#303030", "underline": true } },
+      { "type": "text", "text": "mixed", "paddingX": 0, "paddingY": 0, "style": { "fg": "#4f8eb3", "bg": "oklch(30% 0.05 250)", "bold": true, "dim": true } }
+    ]
+  }
+}

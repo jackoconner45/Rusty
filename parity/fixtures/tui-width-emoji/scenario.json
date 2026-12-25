@@ -1,0 +1,24 @@
+{
+  "width": 14,
+  "root": {
+    "type": "h-stack",
+    "gap": 1,
+    "children": [
+      {
+        "type": "text",
+        "text": "A\u754c\ud83d\ude42e\u0301Z"
+      },
+      {
+        "type": "box",
+        "paddingX": 0,
+        "paddingY": 0,
+        "children": [
+          {
+            "type": "text",
+            "text": "\u0e44\u0e17\u0e22\u0e33"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "width": 40,
+  "root": {
+    "type": "box",
+    "paddingX": 2,
+    "paddingY": 1,
+    "children": [
+      {
+        "type": "v-stack",
+        "gap": 1,
+        "children": [
+          {
+            "type": "text",
+            "text": "title",
+            "style": {
+              "bold": true,
+              "fg": "#ff8800"
+            }
+          },
+          {
+            "type": "h-stack",
+            "gap": 1,
+            "children": [
+              {
+                "type": "text",
+                "text": "left"
+              },
+              {
+                "type": "box",
+                "paddingX": 1,
+                "paddingY": 0,
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "right"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "spacer",
+            "lines": 2.5
+          },
+          {
+            "type": "text",
+            "text": "footer"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+Inline math x² + y² = z² and a/b.               
+                                                
+Display:                                        
+                                                
+ n      n(n+1)                                  
+ ∑  i = ──────                                  
+i=1       2                                     
+                                                
+⎛ 1 │ 2 ⎞                                       
+⎝ 3 │ 4 ⎠                                       

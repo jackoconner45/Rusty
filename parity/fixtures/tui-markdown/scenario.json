@@ -1,0 +1,7 @@
+{
+	"width": 46,
+	"root": {
+		"type": "markdown",
+		"text": "# Heading one\n\nSome **bold** and *italic* and `code` text with a [link](https://example.com).\n\n- first item\n- second item that is long enough to wrap in the viewport\n\n1. ordered\n2. second\n\n> quoted line\n\n```js\nconst x = 1;\n```\n\n---\n"
+	}
+}

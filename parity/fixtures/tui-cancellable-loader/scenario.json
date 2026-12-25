@@ -1,0 +1,10 @@
+{
+	"width": 40,
+	"root": {
+		"type": "cancellable-loader",
+		"message": "Working on it...",
+		"indicator": { "frames": ["◐", "◓", "◑", "◒"], "intervalMs": 50 },
+		"spinnerStyle": { "fg": "#00ff00" },
+		"messageStyle": { "dim": true }
+	}
+}

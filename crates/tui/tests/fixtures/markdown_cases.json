@@ -1,0 +1,1175 @@
+[
+ {
+  "name": "plain",
+  "source": "Hello world",
+  "width": 40,
+  "lines": [
+   "Hello world                             "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "headings",
+  "source": "# One\n## Two\n### Three\n#### Four\n##### Five\n###### Six",
+  "width": 40,
+  "lines": [
+   "\u001b[1m\u001b[36m\u001b[1m\u001b[4mOne\u001b[24m\u001b[22m\u001b[1m\u001b[39m\u001b[22m                                     ",
+   "                                        ",
+   "\u001b[1m\u001b[36m\u001b[1mTwo\u001b[22m\u001b[1m\u001b[39m\u001b[22m                                     ",
+   "                                        ",
+   "\u001b[1m\u001b[36m\u001b[1m### \u001b[22m\u001b[1m\u001b[39m\u001b[22m\u001b[1m\u001b[36m\u001b[1mThree\u001b[22m\u001b[1m\u001b[39m\u001b[22m                               ",
+   "                                        ",
+   "\u001b[1m\u001b[36m\u001b[1m#### \u001b[22m\u001b[1m\u001b[39m\u001b[22m\u001b[1m\u001b[36m\u001b[1mFour\u001b[22m\u001b[1m\u001b[39m\u001b[22m                               ",
+   "                                        ",
+   "\u001b[1m\u001b[36m\u001b[1m##### \u001b[22m\u001b[1m\u001b[39m\u001b[22m\u001b[1m\u001b[36m\u001b[1mFive\u001b[22m\u001b[1m\u001b[39m\u001b[22m                              ",
+   "                                        ",
+   "\u001b[1m\u001b[36m\u001b[1m###### \u001b[22m\u001b[1m\u001b[39m\u001b[22m\u001b[1m\u001b[36m\u001b[1mSix\u001b[22m\u001b[1m\u001b[39m\u001b[22m                              "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "heading-inline",
+  "source": "# with **bold** and `code`",
+  "width": 40,
+  "lines": [
+   "\u001b[1m\u001b[36m\u001b[1m\u001b[4mwith \u001b[24m\u001b[22m\u001b[1m\u001b[39m\u001b[22m\u001b[1m\u001b[1m\u001b[36m\u001b[1m\u001b[4mbold\u001b[24m\u001b[22m\u001b[1m\u001b[1m\u001b[39m\u001b[22m\u001b[1m\u001b[22m\u001b[1m\u001b[36m\u001b[1m\u001b[4m\u001b[1m\u001b[36m\u001b[1m\u001b[4m and \u001b[24m\u001b[22m\u001b[1m\u001b[39m\u001b[22m\u001b[33mcode\u001b[39m                      "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "para-spacing",
+  "source": "first\n\nsecond\n\nthird",
+  "width": 40,
+  "lines": [
+   "first                                   ",
+   "                                        ",
+   "second                                  ",
+   "                                        ",
+   "third                                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "em-star",
+  "source": "*italic* and **bold** and ***both***",
+  "width": 40,
+  "lines": [
+   "\u001b[3mitalic\u001b[23m and \u001b[1mbold\u001b[22m and \u001b[3m\u001b[1mboth\u001b[22m\u001b[23m                "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "em-underscore",
+  "source": "_it_ and __bold__ and ___both___",
+  "width": 40,
+  "lines": [
+   "\u001b[3mit\u001b[23m and \u001b[1mbold\u001b[22m and \u001b[3m\u001b[1mboth\u001b[22m\u001b[23m                    "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "em-intraword",
+  "source": "snake_case_name and a*b*c",
+  "width": 40,
+  "lines": [
+   "snake_case_name and a\u001b[3mb\u001b[23mc                 "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "em-cjk",
+  "source": "中文**加粗**中文 and 中文*斜体*中文",
+  "width": 40,
+  "lines": [
+   "中文\u001b[1m加粗\u001b[22m中文 and 中文\u001b[3m斜体\u001b[23m中文           "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "em-punct",
+  "source": "a**b**c and a__b__c",
+  "width": 40,
+  "lines": [
+   "a\u001b[1mb\u001b[22mc and a__b__c                         "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "del",
+  "source": "~~gone~~ and ~one~ and ~~a **b**~~",
+  "width": 40,
+  "lines": [
+   "\u001b[9mgone\u001b[29m and ~one~ and \u001b[9ma \u001b[1mb\u001b[22m\u001b[29m                  "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "del-strict",
+  "source": "~~ spaced ~~ and ~~ok~~",
+  "width": 40,
+  "lines": [
+   "~~ spaced ~~ and \u001b[9mok\u001b[29m                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "codespan",
+  "source": "use `a` and ``b ` c`` here",
+  "width": 40,
+  "lines": [
+   "use \u001b[33ma\u001b[39m and \u001b[33mb ` c\u001b[39m here                    "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "escape",
+  "source": "\\*not em\\* \\`x\\` \\[y\\]",
+  "width": 40,
+  "lines": [
+   "*not em* `x` y                          "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "br",
+  "source": "line one  \nline two\\\nline three",
+  "width": 40,
+  "lines": [
+   "line one                                ",
+   "line two                                ",
+   "line three                              "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "link-inline",
+  "source": "[text](https://example.com) and [rel](./x.md)",
+  "width": 50,
+  "lines": [
+   "\u001b]8;;https://example.com\u001b\\\u001b[34m\u001b[4mtext\u001b[24m\u001b[39m\u001b]8;;\u001b\\ and rel\u001b[2m (./x.md)\u001b[22m                             "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "link-title",
+  "source": "[text](https://example.com \"title\")",
+  "width": 50,
+  "lines": [
+   "\u001b]8;;https://example.com\u001b\\\u001b[34m\u001b[4mtext\u001b[24m\u001b[39m\u001b]8;;\u001b\\                                              "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "link-autolink",
+  "source": "<https://example.com> <a@b.com>",
+  "width": 50,
+  "lines": [
+   "\u001b]8;;https://example.com\u001b\\\u001b[34m\u001b[4mhttps://example.com\u001b[24m\u001b[39m\u001b]8;;\u001b\\ \u001b]8;;mailto:a@b.com\u001b\\\u001b[34m\u001b[4ma@b.com\u001b[24m\u001b[39m\u001b]8;;\u001b\\                       "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "link-bare",
+  "source": "see https://example.com/x?a=1. and www.example.com ok",
+  "width": 50,
+  "lines": [
+   "see \u001b]8;;https://example.com/x?a=1\u001b\\\u001b[34m\u001b[4mhttps://example.com/x?a=1\u001b[24m\u001b[39m\u001b]8;;\u001b\\. and \u001b]8;;http://www.example.com\u001b\\\u001b[34m\u001b[4mwww.example.com\u001b[24m\u001b[39m\u001b]8;;\u001b\\",
+   "ok                                                "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "link-ref",
+  "source": "[one][ref] and [ref]\n\n[ref]: https://example.com",
+  "width": 50,
+  "lines": [
+   "\u001b]8;;https://example.com\u001b\\\u001b[34m\u001b[4mone\u001b[24m\u001b[39m\u001b]8;;\u001b\\ and \u001b]8;;https://example.com\u001b\\\u001b[34m\u001b[4mref\u001b[24m\u001b[39m\u001b]8;;\u001b\\                                       ",
+   "                                                  "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "link-image",
+  "source": "![alt](https://example.com/i.png)",
+  "width": 50,
+  "lines": [
+   "alt                                               "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "html-inline",
+  "source": "a <b>bold</b> c",
+  "width": 40,
+  "lines": [
+   "a <b>bold</b> c                         "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "html-comment",
+  "source": "a <!-- hidden --> b",
+  "width": 40,
+  "lines": [
+   "a b                                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "html-block",
+  "source": "<div>\nblock\n</div>",
+  "width": 40,
+  "lines": [
+   "<div>                                   ",
+   "block                                   ",
+   "</div>                                  "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "code",
+  "source": "```js\nconst a = 1;\nconsole.log(a);\n```",
+  "width": 40,
+  "lines": [
+   "\u001b[2m```js\u001b[22m                                   ",
+   "  \u001b[32mconst a = 1;\u001b[39m                          ",
+   "  \u001b[32mconsole.log(a);\u001b[39m                       ",
+   "\u001b[2m```\u001b[22m                                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "code-no-lang",
+  "source": "```\nplain\n```",
+  "width": 40,
+  "lines": [
+   "\u001b[2m```\u001b[22m                                     ",
+   "  \u001b[32mplain\u001b[39m                                 ",
+   "\u001b[2m```\u001b[22m                                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "code-indented",
+  "source": "    indented code\n    more",
+  "width": 40,
+  "lines": [
+   "\u001b[2m```\u001b[22m                                     ",
+   "  \u001b[32mindented code\u001b[39m                         ",
+   "  \u001b[32mmore\u001b[39m                                  ",
+   "\u001b[2m```\u001b[22m                                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "code-unclosed",
+  "source": "```rust\nfn main() {}",
+  "width": 40,
+  "lines": [
+   "\u001b[2m```rust\u001b[22m                                 ",
+   "  \u001b[32mfn main() {}\u001b[39m                          ",
+   "\u001b[2m```\u001b[22m                                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-ul",
+  "source": "- one\n- two\n- three",
+  "width": 40,
+  "lines": [
+   "\u001b[36m- \u001b[39mone                                   ",
+   "\u001b[36m- \u001b[39mtwo                                   ",
+   "\u001b[36m- \u001b[39mthree                                 "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-ul-star",
+  "source": "* one\n+ two\n- three",
+  "width": 40,
+  "lines": [
+   "\u001b[36m- \u001b[39mone                                   ",
+   "\u001b[36m- \u001b[39mtwo                                   ",
+   "\u001b[36m- \u001b[39mthree                                 "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-ol",
+  "source": "1. one\n2. two\n3. three",
+  "width": 40,
+  "lines": [
+   "\u001b[36m1. \u001b[39mone                                  ",
+   "\u001b[36m2. \u001b[39mtwo                                  ",
+   "\u001b[36m3. \u001b[39mthree                                "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-ol-start",
+  "source": "3. three\n4. four",
+  "width": 40,
+  "lines": [
+   "\u001b[36m3. \u001b[39mthree                                ",
+   "\u001b[36m4. \u001b[39mfour                                 "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-nested",
+  "source": "- one\n  - inner\n  - inner2\n- two",
+  "width": 40,
+  "lines": [
+   "\u001b[36m- \u001b[39mone                                   ",
+   "    \u001b[36m- \u001b[39minner                             ",
+   "    \u001b[36m- \u001b[39minner2                            ",
+   "\u001b[36m- \u001b[39mtwo                                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-loose",
+  "source": "- one\n\n- two",
+  "width": 40,
+  "lines": [
+   "\u001b[36m- \u001b[39mone                                   ",
+   "                                        ",
+   "\u001b[36m- \u001b[39mtwo                                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-task",
+  "source": "- [ ] todo\n- [x] done",
+  "width": 40,
+  "lines": [
+   "\u001b[36m- [ ] \u001b[39mtodo                              ",
+   "\u001b[36m- [x] \u001b[39mdone                              "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-long",
+  "source": "- a very long list item that should wrap across multiple lines at forty",
+  "width": 40,
+  "lines": [
+   "\u001b[36m- \u001b[39ma very long list item that should wrap",
+   "  across multiple lines at forty        "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-mixed",
+  "source": "1. one\n   - a\n   - b\n2. two",
+  "width": 40,
+  "lines": [
+   "\u001b[36m1. \u001b[39mone                                  ",
+   "    \u001b[36m- \u001b[39ma                                 ",
+   "    \u001b[36m- \u001b[39mb                                 ",
+   "\u001b[36m2. \u001b[39mtwo                                  "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "quote",
+  "source": "> quoted text",
+  "width": 40,
+  "lines": [
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3mquoted text\u001b[23m\u001b[3m\u001b[23m                           "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "quote-multi",
+  "source": "> line one\n> line two",
+  "width": 40,
+  "lines": [
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3mline one\u001b[23m\u001b[3m\u001b[23m                              ",
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3mline two\u001b[23m\u001b[3m\u001b[23m                              "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "quote-nested",
+  "source": "> outer\n>> inner",
+  "width": 40,
+  "lines": [
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3mouter\u001b[23m\u001b[3m\u001b[23m                                 ",
+   "\u001b[2m│ \u001b[22m                                      ",
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m\u001b[2m│ \u001b[22m\u001b[3m\u001b[3minner\u001b[23m\u001b[3m\u001b[3m\u001b[3m\u001b[23m\u001b[3m\u001b[3m\u001b[23m\u001b[3m\u001b[23m                               "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "quote-code",
+  "source": "> ```js\n> x\n> ```",
+  "width": 40,
+  "lines": [
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m\u001b[2m```js\u001b[22m\u001b[23m\u001b[3m\u001b[23m                                 ",
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m  \u001b[32mx\u001b[39m\u001b[23m\u001b[3m\u001b[23m                                   ",
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m\u001b[2m```\u001b[22m\u001b[23m\u001b[3m\u001b[23m                                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "table",
+  "source": "| a | b |\n|---|---|\n| 1 | 2 |\n| 3 | 4 |",
+  "width": 40,
+  "lines": [
+   "┌───┬───┐                               ",
+   "│ \u001b[1ma\u001b[22m │ \u001b[1mb\u001b[22m │                               ",
+   "├───┼───┤                               ",
+   "│ 1 │ 2 │                               ",
+   "├───┼───┤                               ",
+   "│ 3 │ 4 │                               ",
+   "└───┴───┘                               "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "table-align",
+  "source": "| left | center | right |\n|:--|:-:|--:|\n| a | b | c |",
+  "width": 50,
+  "lines": [
+   "┌──────┬────────┬───────┐                         ",
+   "│ \u001b[1mleft\u001b[22m │ \u001b[1mcenter\u001b[22m │ \u001b[1mright\u001b[22m │                         ",
+   "├──────┼────────┼───────┤                         ",
+   "│ a    │ b      │ c     │                         ",
+   "└──────┴────────┴───────┘                         "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "table-wide",
+  "source": "| header one | header two |\n|---|---|\n| a very long cell value here | short |",
+  "width": 30,
+  "lines": [
+   "┌──────────────────┬─────────┐",
+   "│ \u001b[1mheader one      \u001b[22m │ \u001b[1mheader\u001b[22;23;24;25;27;28;29;39m \u001b[22m │",
+   "│ \u001b[1m                \u001b[22m │ \u001b[1mtwo    \u001b[22m │",
+   "├──────────────────┼─────────┤",
+   "│ a very long cell\u001b[22;23;24;25;27;28;29;39m │ short   │",
+   "│ value here       │         │",
+   "└──────────────────┴─────────┘"
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "table-narrow",
+  "source": "| a | b |\n|---|---|\n| 1 | 2 |",
+  "width": 8,
+  "lines": [
+   "| a | b ",
+   "|       ",
+   "|---|---",
+   "|       ",
+   "| 1 | 2 ",
+   "|       "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "hr",
+  "source": "above\n\n---\n\nbelow",
+  "width": 40,
+  "lines": [
+   "above                                   ",
+   "                                        ",
+   "\u001b[2m────────────────────────────────────────\u001b[22m",
+   "                                        ",
+   "below                                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "hr-star",
+  "source": "***",
+  "width": 40,
+  "lines": [
+   "\u001b[2m────────────────────────────────────────\u001b[22m"
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "latex-inline",
+  "source": "energy $E = mc^2$ here",
+  "width": 40,
+  "lines": [
+   "energy E = mc² here                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "latex-block",
+  "source": "$$\n\\frac{a}{b}\n$$",
+  "width": 40,
+  "lines": [
+   "a                                       ",
+   "─                                       ",
+   "b                                       "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "latex-code",
+  "source": "`$not math$`",
+  "width": 40,
+  "lines": [
+   "\u001b[33m$not math$\u001b[39m                              "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "wrap",
+  "source": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word",
+  "width": 20,
+  "lines": [
+   "word word word word ",
+   "word word word word ",
+   "word word word word ",
+   "word word word word ",
+   "word word word word ",
+   "word word word word ",
+   "word word word word ",
+   "word word           "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "longword",
+  "source": "averylongwordthatcannotwrapandmore",
+  "width": 10,
+  "lines": [
+   "averylongw",
+   "ordthatcan",
+   "notwrapand",
+   "more      "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "padding",
+  "source": "hello",
+  "width": 20,
+  "lines": [
+   "                    ",
+   "  hello             ",
+   "                    "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "unicode",
+  "source": "emoji 😀 and 中文 wrapping test here",
+  "width": 16,
+  "lines": [
+   "emoji 😀 and 中 ",
+   "文 wrapping test",
+   "here            "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "space-tokens",
+  "source": "a\n\n\n\nb",
+  "width": 40,
+  "lines": [
+   "a                                       ",
+   "                                        ",
+   "b                                       "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "setext",
+  "source": "Title\n=====\n\nSub\n---",
+  "width": 40,
+  "lines": [
+   "\u001b[1m\u001b[36m\u001b[1m\u001b[4mTitle\u001b[24m\u001b[22m\u001b[1m\u001b[39m\u001b[22m                                   ",
+   "                                        ",
+   "\u001b[1m\u001b[36m\u001b[1mSub\u001b[22m\u001b[1m\u001b[39m\u001b[22m                                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "nested-mixed",
+  "source": "> - one\n> - two\n>\n> ```\n> code\n> ```",
+  "width": 40,
+  "lines": [
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m\u001b[36m- \u001b[39m\u001b[3m\u001b[3mone\u001b[23m\u001b[3m\u001b[23m                                 ",
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m\u001b[36m- \u001b[39m\u001b[3m\u001b[3mtwo\u001b[23m\u001b[3m\u001b[23m                                 ",
+   "\u001b[2m│ \u001b[22m                                      ",
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m\u001b[2m```\u001b[22m\u001b[23m\u001b[3m\u001b[23m                                   ",
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m  \u001b[32mcode\u001b[39m\u001b[23m\u001b[3m\u001b[23m                                ",
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m\u001b[2m```\u001b[22m\u001b[23m\u001b[3m\u001b[23m                                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "checkbox-loose",
+  "source": "- [x] done\n\n- [ ] not",
+  "width": 40,
+  "lines": [
+   "\u001b[36m- [x] \u001b[39mdone                              ",
+   "                                        ",
+   "\u001b[36m- [ ] \u001b[39mnot                               "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "link-cjk",
+  "source": "看 https://example.com，然后继续",
+  "width": 40,
+  "lines": [
+   "看 \u001b]8;;https://example.com\u001b\\\u001b[34m\u001b[4mhttps://example.com\u001b[24m\u001b[39m\u001b]8;;\u001b\\，然后继续        "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "styled-default",
+  "source": "**bold** plain",
+  "width": 30,
+  "lines": [
+   "\u001b[1m\u001b[1m\u001b[31mbold\u001b[39m\u001b[22m\u001b[1m\u001b[22m\u001b[1m\u001b[31m\u001b[1m\u001b[31m plain\u001b[39m\u001b[22m                    "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "preserve-markers",
+  "source": "1) one\n2) two\n3) three",
+  "width": 40,
+  "lines": [
+   "\u001b[36m1) \u001b[39mone                                  ",
+   "\u001b[36m2) \u001b[39mtwo                                  ",
+   "\u001b[36m3) \u001b[39mthree                                "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "preserve-escapes",
+  "source": "a \\* b",
+  "width": 40,
+  "lines": [
+   "a \\* b                                  "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "no-latex",
+  "source": "$x^2$",
+  "width": 40,
+  "lines": [
+   "$x^2$                                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "transform",
+  "source": "abc",
+  "width": 40,
+  "lines": [
+   "ABC                                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "em-nested",
+  "source": "**bold *italic* bold** and *em **strong** em*",
+  "width": 40,
+  "lines": [
+   "\u001b[1mbold \u001b[3mitalic\u001b[23m bold\u001b[22m and \u001b[3mem \u001b[1mstrong\u001b[22m em\u001b[23m       "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "em-triple",
+  "source": "***three*** **two** *one*",
+  "width": 40,
+  "lines": [
+   "\u001b[3m\u001b[1mthree\u001b[22m\u001b[23m \u001b[1mtwo\u001b[22m \u001b[3mone\u001b[23m                           "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "em-mixed-cjk",
+  "source": "日本語**強調**テスト。次は**強調**です",
+  "width": 40,
+  "lines": [
+   "日本語\u001b[1m強調\u001b[22mテスト。次は\u001b[1m強調\u001b[22mです          "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "em-punct-cjk",
+  "source": "汉字**粗体**，然后是**更多**",
+  "width": 40,
+  "lines": [
+   "汉字\u001b[1m粗体\u001b[22m，然后是\u001b[1m更多\u001b[22m                    "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "em-underscore-word",
+  "source": "foo_bar_baz foo__bar__baz",
+  "width": 40,
+  "lines": [
+   "foo_bar_baz foo__bar__baz               "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "del-nested",
+  "source": "~~a ~~b~~ c~~",
+  "width": 40,
+  "lines": [
+   "\u001b[9ma ~~b\u001b[29m c~~                               "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "del-cjk",
+  "source": "前~~削除~~後",
+  "width": 40,
+  "lines": [
+   "前\u001b[9m削除\u001b[29m後                                "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "code-fence-tilde",
+  "source": "~~~py\nprint(1)\n~~~",
+  "width": 40,
+  "lines": [
+   "\u001b[2m```py\u001b[22m                                   ",
+   "  \u001b[32mprint(1)\u001b[39m                              ",
+   "\u001b[2m```\u001b[22m                                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "code-indent-fence",
+  "source": "  ```js\n  x\n  ```",
+  "width": 40,
+  "lines": [
+   "\u001b[2m```js\u001b[22m                                   ",
+   "  \u001b[32mx\u001b[39m                                     ",
+   "\u001b[2m```\u001b[22m                                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-nested-3",
+  "source": "- a\n  - b\n    - c\n- d",
+  "width": 40,
+  "lines": [
+   "\u001b[36m- \u001b[39ma                                     ",
+   "    \u001b[36m- \u001b[39mb                                 ",
+   "        \u001b[36m- \u001b[39mc                             ",
+   "\u001b[36m- \u001b[39md                                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-continuation",
+  "source": "- one\n  continued line\n- two",
+  "width": 40,
+  "lines": [
+   "\u001b[36m- \u001b[39mone                                   ",
+   "  continued line                        ",
+   "\u001b[36m- \u001b[39mtwo                                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-code-child",
+  "source": "- item\n\n  ```js\n  x\n  ```",
+  "width": 40,
+  "lines": [
+   "\u001b[36m- \u001b[39mitem                                  ",
+   "                                        ",
+   "  \u001b[2m```js\u001b[22m                                 ",
+   "    \u001b[32mx\u001b[39m                                   ",
+   "  \u001b[2m```\u001b[22m                                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-para",
+  "source": "1. first\n\n   second para\n\n2. next",
+  "width": 40,
+  "lines": [
+   "\u001b[36m1. \u001b[39mfirst                                ",
+   "                                        ",
+   "   second para                          ",
+   "                                        ",
+   "\u001b[36m2. \u001b[39mnext                                 "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "list-tight-para",
+  "source": "- a\n- b\n  - c\n  - d\n- e",
+  "width": 30,
+  "lines": [
+   "\u001b[36m- \u001b[39ma                           ",
+   "\u001b[36m- \u001b[39mb                           ",
+   "    \u001b[36m- \u001b[39mc                       ",
+   "    \u001b[36m- \u001b[39md                       ",
+   "\u001b[36m- \u001b[39me                           "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "quote-list",
+  "source": "> - one\n> - two",
+  "width": 40,
+  "lines": [
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m\u001b[36m- \u001b[39m\u001b[3m\u001b[3mone\u001b[23m\u001b[3m\u001b[23m                                 ",
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m\u001b[36m- \u001b[39m\u001b[3m\u001b[3mtwo\u001b[23m\u001b[3m\u001b[23m                                 "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "quote-heading",
+  "source": "> # Title\n> text",
+  "width": 40,
+  "lines": [
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m\u001b[1m\u001b[36m\u001b[1m\u001b[4mTitle\u001b[24m\u001b[22m\u001b[1m\u001b[39m\u001b[22m\u001b[23m\u001b[3m\u001b[23m                                 ",
+   "\u001b[2m│ \u001b[22m                                      ",
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3mtext\u001b[23m\u001b[3m\u001b[23m                                  "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "quote-hr",
+  "source": "> a\n>\n> ---\n> b",
+  "width": 40,
+  "lines": [
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3ma\u001b[23m\u001b[3m\u001b[23m                                     ",
+   "\u001b[2m│ \u001b[22m                                      ",
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3m\u001b[2m──────────────────────────────────────\u001b[22m\u001b[23m\u001b[3m\u001b[23m",
+   "\u001b[2m│ \u001b[22m                                      ",
+   "\u001b[2m│ \u001b[22m\u001b[3m\u001b[3mb\u001b[23m\u001b[3m\u001b[23m                                     "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "table-escaped",
+  "source": "| a \\| b | c |\n|---|---|\n| 1 | 2 |",
+  "width": 40,
+  "lines": [
+   "┌───────┬───┐                           ",
+   "│ \u001b[1ma | b\u001b[22m │ \u001b[1mc\u001b[22m │                           ",
+   "├───────┼───┤                           ",
+   "│ 1     │ 2 │                           ",
+   "└───────┴───┘                           "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "table-inline",
+  "source": "| **a** | `b` |\n|---|---|\n| [x](https://e.com) | y |",
+  "width": 50,
+  "lines": [
+   "┌───┬───┐                                         ",
+   "│ \u001b[1m\u001b[1ma\u001b[22m\u001b[1m\u001b[22m │ \u001b[1m\u001b[33mb\u001b[39m\u001b[22m │                                         ",
+   "├───┼───┤                                         ",
+   "│ \u001b]8;;https://e.com\u001b\\\u001b[34m\u001b[4mx\u001b[24m\u001b[39m\u001b]8;;\u001b\\ │ y │                                         ",
+   "└───┴───┘                                         "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "table-no-body",
+  "source": "| a | b |\n|---|---|",
+  "width": 40,
+  "lines": [
+   "┌───┬───┐                               ",
+   "│ \u001b[1ma\u001b[22m │ \u001b[1mb\u001b[22m │                               ",
+   "├───┼───┤                               ",
+   "└───┴───┘                               "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "link-parens",
+  "source": "[x](https://en.wikipedia.org/wiki/Foo_(bar))",
+  "width": 50,
+  "lines": [
+   "\u001b]8;;https://en.wikipedia.org/wiki/Foo_(bar)\u001b\\\u001b[34m\u001b[4mx\u001b[24m\u001b[39m\u001b]8;;\u001b\\                                                 "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "link-angle",
+  "source": "[x](<https://e.com/a b>)",
+  "width": 50,
+  "lines": [
+   "\u001b]8;;https://e.com/a b\u001b\\\u001b[34m\u001b[4mx\u001b[24m\u001b[39m\u001b]8;;\u001b\\                                                 "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "link-nested-em",
+  "source": "[**bold** text](https://e.com)",
+  "width": 50,
+  "lines": [
+   "\u001b]8;;https://e.com\u001b\\\u001b[34m\u001b[4m\u001b[1mbold\u001b[22m text\u001b[24m\u001b[39m\u001b]8;;\u001b\\                                         "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "link-image-em",
+  "source": "![**a**](https://e.com/i.png)",
+  "width": 50,
+  "lines": [
+   "**a**                                             "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "ref-case",
+  "source": "[Ref][] and [ref]\n\n[ref]: https://e.com \"t\"",
+  "width": 50,
+  "lines": [
+   "\u001b]8;;https://e.com\u001b\\\u001b[34m\u001b[4mRef\u001b[24m\u001b[39m\u001b]8;;\u001b\\ and \u001b]8;;https://e.com\u001b\\\u001b[34m\u001b[4mref\u001b[24m\u001b[39m\u001b]8;;\u001b\\                                       ",
+   "                                                  "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "html-pre",
+  "source": "<pre>\nx\n</pre>",
+  "width": 40,
+  "lines": [
+   "<pre>                                   ",
+   "x                                       ",
+   "</pre>                                  "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "html-comment-block",
+  "source": "a\n\n<!-- c -->\n\nb",
+  "width": 40,
+  "lines": [
+   "a                                       ",
+   "                                        ",
+   "b                                       "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "hr-spaces",
+  "source": "- - -\n_ _ _\n* * *",
+  "width": 40,
+  "lines": [
+   "\u001b[2m────────────────────────────────────────\u001b[22m",
+   "                                        ",
+   "\u001b[2m────────────────────────────────────────\u001b[22m",
+   "                                        ",
+   "\u001b[2m────────────────────────────────────────\u001b[22m"
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "setext-multi",
+  "source": "line one\nline two\n===",
+  "width": 40,
+  "lines": [
+   "\u001b[1m\u001b[36m\u001b[1m\u001b[4mline one\u001b[24m\u001b[22m\u001b[1m\u001b[39m\u001b[22m                                ",
+   "\u001b[1m\u001b[36m\u001b[1m\u001b[4mline two\u001b[24m\u001b[22m\u001b[1m\u001b[39m\u001b[22m                                "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "backslash-end",
+  "source": "text\\",
+  "width": 40,
+  "lines": [
+   "text\\                                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "unicode-zwj",
+  "source": "👨‍👩‍👧 and 🇯🇵 flag",
+  "width": 20,
+  "lines": [
+   "👨‍👩‍👧 and 🇯🇵 flag      "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "nbsp",
+  "source": "a b c",
+  "width": 40,
+  "lines": [
+   "a b c                                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "latex-escaped",
+  "source": "\\$5 and $x$",
+  "width": 40,
+  "lines": [
+   "$5 and x                                "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "latex-currency",
+  "source": "costs $5 and $6 total",
+  "width": 40,
+  "lines": [
+   "costs $5 and $6 total                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "latex-bracket",
+  "source": "\\[ a + b \\]",
+  "width": 40,
+  "lines": [
+   "a + b                                   "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "latex-pending",
+  "source": "$$\n\\frac{a}{",
+  "width": 40,
+  "lines": [
+   "$$                                      ",
+   "\\frac{a}{                               "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "table-in-latex",
+  "source": "$$\n| a | b |\n|---|---|\n$$",
+  "width": 40,
+  "lines": [
+   "$$                                      ",
+   "                                        ",
+   "┌────┬───┐                              ",
+   "│ \u001b[1ma \u001b[22m │ \u001b[1mb\u001b[22m │                              ",
+   "├────┼───┤                              ",
+   "│ $$ │   │                              ",
+   "└────┴───┘                              "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ },
+ {
+  "name": "task-nested",
+  "source": "- [ ] a\n  - [x] b",
+  "width": 40,
+  "lines": [
+   "\u001b[36m- [ ] \u001b[39ma                                 ",
+   "    \u001b[36m- [x] \u001b[39mb                             "
+  ],
+  "paddingX": 0,
+  "paddingY": 0
+ }
+]

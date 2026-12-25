@@ -1,0 +1,237 @@
+[
+ {
+  "source": "\\mathbb{C}^3 \\to \\mathbb{C}^3",
+  "plain": "ℂ³ → ℂ³",
+  "display": "ℂ³ → ℂ³"
+ },
+ {
+  "source": "\\{3x+2y,\\; 27x^2-4z-1,\\; x(x-1)(x+1)\\} \\quad\\Rightarrow\\quad x \\in \\{0, \\pm 1\\},",
+  "plain": "{3x+2y, 27x²-4z-1, x(x-1)(x+1)} ⇒ x ∈ {0, ± 1},",
+  "display": "{3x+2y, 27x²-4z-1, x(x-1)(x+1)} ⇒ x ∈ {0, ± 1},"
+ },
+ {
+  "source": "F_1 = -\\frac{1}{4x^2}.",
+  "plain": "F₁ = -1/(4x²).",
+  "display": "        1\nF₁ = - ─── .\n       4x²"
+ },
+ {
+  "source": "[\\mathbb{C}(x,y,z):\\mathbb{C}(F_1,F_2,F_3)] = 3",
+  "plain": "[ℂ(x,y,z):ℂ(F₁,F₂,F₃)] = 3",
+  "display": "[ℂ(x,y,z):ℂ(F₁,F₂,F₃)] = 3"
+ },
+ {
+  "source": "\\sqrt{2}",
+  "plain": "√2",
+  "display": "√2"
+ },
+ {
+  "source": "\\sqrt[3]{x+1}",
+  "plain": "∛(x+1)",
+  "display": "∛(x+1)"
+ },
+ {
+  "source": "\\frac{a+b}{c-d}",
+  "plain": "(a+b)/(c-d)",
+  "display": "a+b\n───\nc-d"
+ },
+ {
+  "source": "\\dfrac{1}{2} + \\tfrac{3}{4}",
+  "plain": "1/2 + 3/4",
+  "display": "1\n─ + 3/4\n2"
+ },
+ {
+  "source": "x^{2n+1} + y_{i,j}",
+  "plain": "x²ⁿ⁺¹ + y_(i,j)",
+  "display": "x²ⁿ⁺¹ + y_(i,j)"
+ },
+ {
+  "source": "\\sum_{i=1}^{n} i^2",
+  "plain": "∑ᵢ₌₁ⁿ i²",
+  "display": " n\n ∑  i²\ni=1"
+ },
+ {
+  "source": "\\int_0^\\infty e^{-x} dx",
+  "plain": "∫₀^∞ e⁻ˣ dx",
+  "display": "∞\n∫ e⁻ˣ dx\n0"
+ },
+ {
+  "source": "\\lim_{x \\to 0} \\frac{\\sin x}{x}",
+  "plain": "lim[x→0] (sin x)/x",
+  "display": "     sin x\nlim  ─────\nx→0    x"
+ },
+ {
+  "source": "\\left( \\frac{a}{b} \\right)",
+  "plain": "( a/b )",
+  "display": "  a\n( ─ )\n  b"
+ },
+ {
+  "source": "\\begin{matrix} a & b \\\\ c & d \\end{matrix}",
+  "plain": "a │ b\nc │ d",
+  "display": "a │ b\nc │ d"
+ },
+ {
+  "source": "\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}",
+  "plain": "⎛ 1 │ 2 ⎞\n⎝ 3 │ 4 ⎠",
+  "display": "⎛ 1 │ 2 ⎞\n⎝ 3 │ 4 ⎠"
+ },
+ {
+  "source": "\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}",
+  "plain": "⎡ 1 │ 0 ⎤\n⎣ 0 │ 1 ⎦",
+  "display": "⎡ 1 │ 0 ⎤\n⎣ 0 │ 1 ⎦"
+ },
+ {
+  "source": "\\begin{vmatrix} a & b \\\\ c & d \\end{vmatrix}",
+  "plain": "│ a │ b │\n│ c │ d │",
+  "display": "│ a │ b │\n│ c │ d │"
+ },
+ {
+  "source": "\\begin{cases} x & x > 0 \\\\ -x & x \\le 0 \\end{cases}",
+  "plain": "⎧ x  if x > 0\n⎨\n⎩ -x if x ≤ 0",
+  "display": "⎧ x  if x > 0\n⎨\n⎩ -x if x ≤ 0"
+ },
+ {
+  "source": "\\begin{aligned} a &= b + c \\\\ d &= e \\end{aligned}",
+  "plain": "a = b + c\nd = e",
+  "display": "a = b + c\nd = e"
+ },
+ {
+  "source": "\\text{hello world} + x",
+  "plain": "hello world + x",
+  "display": "hello world + x"
+ },
+ {
+  "source": "\\mathrm{d}x",
+  "plain": "dx",
+  "display": "dx"
+ },
+ {
+  "source": "\\mathbf{v} \\cdot \\mathbf{w}",
+  "plain": "v · w",
+  "display": "v · w"
+ },
+ {
+  "source": "\\vec{a} + \\hat{b} + \\bar{c} + \\tilde{d}",
+  "plain": "a⃗ + b̂ + c̅ + d̃",
+  "display": "a⃗ + b̂ + c̅ + d̃"
+ },
+ {
+  "source": "\\overline{AB} \\underline{CD}",
+  "plain": "overline(AB) underline(CD)",
+  "display": "overline(AB) underline(CD)"
+ },
+ {
+  "source": "\\alpha \\beta \\gamma \\Gamma \\Delta \\Omega",
+  "plain": "α β γ Γ Δ Ω",
+  "display": "α β γ Γ Δ Ω"
+ },
+ {
+  "source": "\\pm \\mp \\times \\div \\cdot \\ast \\star",
+  "plain": "± ∓ × ÷ · ∗ ⋆",
+  "display": "± ∓ × ÷ · ∗ ⋆"
+ },
+ {
+  "source": "\\le \\ge \\ne \\equiv \\approx \\sim \\simeq \\cong",
+  "plain": "≤ ≥ ≠ ≡ ≈ ∼ ≃ ≅",
+  "display": "≤ ≥ ≠ ≡ ≈ ∼ ≃ ≅"
+ },
+ {
+  "source": "\\subset \\subseteq \\supset \\supseteq \\in \\notin \\ni",
+  "plain": "⊂ ⊆ ⊃ ⊇ ∈ ∉ ∋",
+  "display": "⊂ ⊆ ⊃ ⊇ ∈ ∉ ∋"
+ },
+ {
+  "source": "\\forall x \\exists y \\neg p \\land q \\lor r",
+  "plain": "∀ x ∃ y ¬ p ∧ q ∨ r",
+  "display": "∀ x ∃ y ¬ p ∧ q ∨ r"
+ },
+ {
+  "source": "\\infty \\partial \\nabla \\emptyset \\varnothing",
+  "plain": "∞ ∂ ∇ ∅ ∅",
+  "display": "∞ ∂ ∇ ∅ ∅"
+ },
+ {
+  "source": "\\ldots \\cdots \\vdots \\ddots",
+  "plain": "… ⋯ ⋮ ⋱",
+  "display": "… ⋯ ⋮ ⋱"
+ },
+ {
+  "source": "a \\, b \\; c \\quad d \\qquad e",
+  "plain": "a b c d e",
+  "display": "a b c d e"
+ },
+ {
+  "source": "\\operatorname{sgn}(x)",
+  "plain": "sgn (x)",
+  "display": "sgn (x)"
+ },
+ {
+  "source": "\\mathcal{F} \\mathscr{G} \\mathfrak{h}",
+  "plain": "F G h",
+  "display": "F G h"
+ },
+ {
+  "source": "{a \\over b}",
+  "plain": null,
+  "display": null
+ },
+ {
+  "source": "x = \\frac{\\frac{a}{b}}{\\frac{c}{d}}",
+  "plain": "x = (a/b)/(c/d)",
+  "display": "    a/b\nx = ───\n    c/d"
+ },
+ {
+  "source": "\\sqrt{\\frac{a}{b}}",
+  "plain": "√(a/b)",
+  "display": "   a\n√( ─ )\n   b"
+ },
+ {
+  "source": "\\left[ x \\right]",
+  "plain": "[ x ]",
+  "display": "[ x ]"
+ },
+ {
+  "source": "\\left\\{ x \\right\\}",
+  "plain": "{ x }",
+  "display": "{ x }"
+ },
+ {
+  "source": "f'(x) + g''(x)",
+  "plain": "f'(x) + g''(x)",
+  "display": "f'(x) + g''(x)"
+ },
+ {
+  "source": "\\begin{array}{cc} 1 & 2 \\\\ 3 & 4 \\end{array}",
+  "plain": "1 │ 2\n3 │ 4",
+  "display": "1 │ 2\n3 │ 4"
+ },
+ {
+  "source": "\\not= \\not\\in",
+  "plain": "≠ ∉",
+  "display": "≠ ∉"
+ },
+ {
+  "source": "25\\%",
+  "plain": "25%",
+  "display": "25%"
+ },
+ {
+  "source": "a \\ b",
+  "plain": "a b",
+  "display": "a b"
+ },
+ {
+  "source": "\\unknowncommand{x}",
+  "plain": null,
+  "display": null
+ },
+ {
+  "source": "\\frac{a}",
+  "plain": null,
+  "display": null
+ },
+ {
+  "source": "\\left( x",
+  "plain": "( x",
+  "display": "( x"
+ }
+]

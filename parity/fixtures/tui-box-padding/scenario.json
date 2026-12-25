@@ -1,0 +1,13 @@
+{
+  "width": 24,
+  "root": {
+    "type": "box",
+    "paddingX": 1,
+    "paddingY": 1,
+    "children": [
+      { "type": "truncated-text", "text": "Header line that is too long to fit", "paddingX": 0, "paddingY": 0 },
+      { "type": "spacer", "lines": 1 },
+      { "type": "text", "text": "Body text wraps across lines here.", "paddingX": 0, "paddingY": 0, "style": { "fg": 4, "italic": true } }
+    ]
+  }
+}

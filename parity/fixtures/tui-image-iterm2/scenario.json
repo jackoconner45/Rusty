@@ -1,0 +1,14 @@
+{
+	"width": 40,
+	"capabilities": { "images": "iterm2", "trueColor": true, "hyperlinks": false },
+	"root": {
+		"type": "image",
+		"data": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAK",
+		"mimeType": "image/png",
+		"dimensions": { "widthPx": 40, "heightPx": 10 },
+		"imageId": 77,
+		"maxWidthCells": 20,
+		"maxHeightCells": 6,
+		"filename": "photo.png"
+	}
+}

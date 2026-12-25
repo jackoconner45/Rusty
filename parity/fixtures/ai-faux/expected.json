@@ -1,0 +1,444 @@
+[
+	{
+		"type": "start",
+		"partial": {
+			"role": "assistant",
+			"content": [],
+			"api": "faux",
+			"provider": "faux",
+			"model": "faux-1",
+			"usage": {
+				"input": 9,
+				"output": 8,
+				"cacheRead": 0,
+				"cacheWrite": 0,
+				"totalTokens": 17,
+				"cost": {
+					"input": 0,
+					"output": 0,
+					"cacheRead": 0,
+					"cacheWrite": 0,
+					"total": 0
+				}
+			},
+			"stopReason": "pending",
+			"responseId": "response-1",
+			"timestamp": 0
+		}
+	},
+	{
+		"type": "thinking_start",
+		"contentIndex": 0,
+		"partial": {
+			"role": "assistant",
+			"content": [
+				{
+					"type": "thinking",
+					"thinking": "think"
+				}
+			],
+			"api": "faux",
+			"provider": "faux",
+			"model": "faux-1",
+			"usage": {
+				"input": 9,
+				"output": 8,
+				"cacheRead": 0,
+				"cacheWrite": 0,
+				"totalTokens": 17,
+				"cost": {
+					"input": 0,
+					"output": 0,
+					"cacheRead": 0,
+					"cacheWrite": 0,
+					"total": 0
+				}
+			},
+			"stopReason": "pending",
+			"responseId": "response-1",
+			"timestamp": 0
+		}
+	},
+	{
+		"type": "thinking_delta",
+		"contentIndex": 0,
+		"delta": "think",
+		"partial": {
+			"role": "assistant",
+			"content": [
+				{
+					"type": "thinking",
+					"thinking": "think"
+				}
+			],
+			"api": "faux",
+			"provider": "faux",
+			"model": "faux-1",
+			"usage": {
+				"input": 9,
+				"output": 8,
+				"cacheRead": 0,
+				"cacheWrite": 0,
+				"totalTokens": 17,
+				"cost": {
+					"input": 0,
+					"output": 0,
+					"cacheRead": 0,
+					"cacheWrite": 0,
+					"total": 0
+				}
+			},
+			"stopReason": "pending",
+			"responseId": "response-1",
+			"timestamp": 0
+		}
+	},
+	{
+		"type": "thinking_end",
+		"contentIndex": 0,
+		"content": "think",
+		"partial": {
+			"role": "assistant",
+			"content": [
+				{
+					"type": "thinking",
+					"thinking": "think"
+				}
+			],
+			"api": "faux",
+			"provider": "faux",
+			"model": "faux-1",
+			"usage": {
+				"input": 9,
+				"output": 8,
+				"cacheRead": 0,
+				"cacheWrite": 0,
+				"totalTokens": 17,
+				"cost": {
+					"input": 0,
+					"output": 0,
+					"cacheRead": 0,
+					"cacheWrite": 0,
+					"total": 0
+				}
+			},
+			"stopReason": "pending",
+			"responseId": "response-1",
+			"timestamp": 0
+		}
+	},
+	{
+		"type": "toolcall_start",
+		"contentIndex": 1,
+		"partial": {
+			"role": "assistant",
+			"content": [
+				{
+					"type": "thinking",
+					"thinking": "think"
+				},
+				{
+					"type": "toolCall",
+					"id": "call-1",
+					"name": "echo",
+					"arguments": {
+						"text": "hi"
+					}
+				}
+			],
+			"api": "faux",
+			"provider": "faux",
+			"model": "faux-1",
+			"usage": {
+				"input": 9,
+				"output": 8,
+				"cacheRead": 0,
+				"cacheWrite": 0,
+				"totalTokens": 17,
+				"cost": {
+					"input": 0,
+					"output": 0,
+					"cacheRead": 0,
+					"cacheWrite": 0,
+					"total": 0
+				}
+			},
+			"stopReason": "pending",
+			"responseId": "response-1",
+			"timestamp": 0
+		}
+	},
+	{
+		"type": "toolcall_delta",
+		"contentIndex": 1,
+		"delta": "{\"text\":\"hi\"}",
+		"partial": {
+			"role": "assistant",
+			"content": [
+				{
+					"type": "thinking",
+					"thinking": "think"
+				},
+				{
+					"type": "toolCall",
+					"id": "call-1",
+					"name": "echo",
+					"arguments": {
+						"text": "hi"
+					}
+				}
+			],
+			"api": "faux",
+			"provider": "faux",
+			"model": "faux-1",
+			"usage": {
+				"input": 9,
+				"output": 8,
+				"cacheRead": 0,
+				"cacheWrite": 0,
+				"totalTokens": 17,
+				"cost": {
+					"input": 0,
+					"output": 0,
+					"cacheRead": 0,
+					"cacheWrite": 0,
+					"total": 0
+				}
+			},
+			"stopReason": "pending",
+			"responseId": "response-1",
+			"timestamp": 0
+		}
+	},
+	{
+		"type": "toolcall_end",
+		"contentIndex": 1,
+		"toolCall": {
+			"type": "toolCall",
+			"id": "call-1",
+			"name": "echo",
+			"arguments": {
+				"text": "hi"
+			}
+		},
+		"partial": {
+			"role": "assistant",
+			"content": [
+				{
+					"type": "thinking",
+					"thinking": "think"
+				},
+				{
+					"type": "toolCall",
+					"id": "call-1",
+					"name": "echo",
+					"arguments": {
+						"text": "hi"
+					}
+				}
+			],
+			"api": "faux",
+			"provider": "faux",
+			"model": "faux-1",
+			"usage": {
+				"input": 9,
+				"output": 8,
+				"cacheRead": 0,
+				"cacheWrite": 0,
+				"totalTokens": 17,
+				"cost": {
+					"input": 0,
+					"output": 0,
+					"cacheRead": 0,
+					"cacheWrite": 0,
+					"total": 0
+				}
+			},
+			"stopReason": "pending",
+			"responseId": "response-1",
+			"timestamp": 0
+		}
+	},
+	{
+		"type": "text_start",
+		"contentIndex": 2,
+		"partial": {
+			"role": "assistant",
+			"content": [
+				{
+					"type": "thinking",
+					"thinking": "think"
+				},
+				{
+					"type": "toolCall",
+					"id": "call-1",
+					"name": "echo",
+					"arguments": {
+						"text": "hi"
+					}
+				},
+				{
+					"type": "text",
+					"text": "done"
+				}
+			],
+			"api": "faux",
+			"provider": "faux",
+			"model": "faux-1",
+			"usage": {
+				"input": 9,
+				"output": 8,
+				"cacheRead": 0,
+				"cacheWrite": 0,
+				"totalTokens": 17,
+				"cost": {
+					"input": 0,
+					"output": 0,
+					"cacheRead": 0,
+					"cacheWrite": 0,
+					"total": 0
+				}
+			},
+			"stopReason": "pending",
+			"responseId": "response-1",
+			"timestamp": 0
+		}
+	},
+	{
+		"type": "text_delta",
+		"contentIndex": 2,
+		"delta": "done",
+		"partial": {
+			"role": "assistant",
+			"content": [
+				{
+					"type": "thinking",
+					"thinking": "think"
+				},
+				{
+					"type": "toolCall",
+					"id": "call-1",
+					"name": "echo",
+					"arguments": {
+						"text": "hi"
+					}
+				},
+				{
+					"type": "text",
+					"text": "done"
+				}
+			],
+			"api": "faux",
+			"provider": "faux",
+			"model": "faux-1",
+			"usage": {
+				"input": 9,
+				"output": 8,
+				"cacheRead": 0,
+				"cacheWrite": 0,
+				"totalTokens": 17,
+				"cost": {
+					"input": 0,
+					"output": 0,
+					"cacheRead": 0,
+					"cacheWrite": 0,
+					"total": 0
+				}
+			},
+			"stopReason": "pending",
+			"responseId": "response-1",
+			"timestamp": 0
+		}
+	},
+	{
+		"type": "text_end",
+		"contentIndex": 2,
+		"content": "done",
+		"partial": {
+			"role": "assistant",
+			"content": [
+				{
+					"type": "thinking",
+					"thinking": "think"
+				},
+				{
+					"type": "toolCall",
+					"id": "call-1",
+					"name": "echo",
+					"arguments": {
+						"text": "hi"
+					}
+				},
+				{
+					"type": "text",
+					"text": "done"
+				}
+			],
+			"api": "faux",
+			"provider": "faux",
+			"model": "faux-1",
+			"usage": {
+				"input": 9,
+				"output": 8,
+				"cacheRead": 0,
+				"cacheWrite": 0,
+				"totalTokens": 17,
+				"cost": {
+					"input": 0,
+					"output": 0,
+					"cacheRead": 0,
+					"cacheWrite": 0,
+					"total": 0
+				}
+			},
+			"stopReason": "pending",
+			"responseId": "response-1",
+			"timestamp": 0
+		}
+	},
+	{
+		"type": "done",
+		"reason": "toolUse",
+		"message": {
+			"role": "assistant",
+			"content": [
+				{
+					"type": "thinking",
+					"thinking": "think"
+				},
+				{
+					"type": "toolCall",
+					"id": "call-1",
+					"name": "echo",
+					"arguments": {
+						"text": "hi"
+					}
+				},
+				{
+					"type": "text",
+					"text": "done"
+				}
+			],
+			"api": "faux",
+			"provider": "faux",
+			"model": "faux-1",
+			"usage": {
+				"input": 9,
+				"output": 8,
+				"cacheRead": 0,
+				"cacheWrite": 0,
+				"totalTokens": 17,
+				"cost": {
+					"input": 0,
+					"output": 0,
+					"cacheRead": 0,
+					"cacheWrite": 0,
+					"total": 0
+				}
+			},
+			"stopReason": "toolUse",
+			"responseId": "response-1",
+			"timestamp": 0
+		}
+	}
+]

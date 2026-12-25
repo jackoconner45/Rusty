@@ -1,0 +1,23 @@
+{
+	"width": 36,
+	"root": {
+		"type": "v-stack",
+		"gap": 0,
+		"children": [
+			{
+				"type": "editor",
+				"text": "hello world\nsecond line",
+				"paddingX": 1,
+				"terminalRows": 24,
+				"focused": true
+			},
+			{
+				"type": "editor",
+				"text": "This is a long line of text that wraps across several visual lines and triggers scroll indicators.\nline two\nline three\nline four\nline five\nline six",
+				"paddingX": 2,
+				"terminalRows": 8,
+				"focused": false
+			}
+		]
+	}
+}

@@ -1,0 +1,25 @@
+{
+	"width": 40,
+	"capabilities": { "images": null, "trueColor": true, "hyperlinks": false },
+	"root": {
+		"type": "v-stack",
+		"gap": 0,
+		"children": [
+			{
+				"type": "image",
+				"data": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAK",
+				"mimeType": "image/png",
+				"dimensions": { "widthPx": 40, "heightPx": 10 },
+				"filename": "photo.png",
+				"fallbackStyle": { "fg": "#ff00ff", "dim": true }
+			},
+			{
+				"type": "image",
+				"data": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAK",
+				"mimeType": "image/jpeg",
+				"dimensions": { "widthPx": 640, "heightPx": 480 },
+				"fallbackStyle": { "bg": "#222222", "fg": "#ffffff" }
+			}
+		]
+	}
+}

@@ -1,0 +1,31 @@
+[package]
+name = "rusty-ai"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Model catalog, providers, streaming and auth for Rusty."
+repository.workspace = true
+
+[dependencies]
+rusty-telemetry = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true, features = ["preserve_order"] }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+futures = { workspace = true }
+async-trait = "0.1"
+urlencoding = "2"
+p256 = { version = "0.13", features = ["ecdsa"] }
+ring = "=0.17.14"
+indexmap = { version = "2", features = ["serde"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "json", "gzip"] }
+rand = "0.9"
+sha2 = "0.10"
+base64 = "0.22"
+regex = "1"
+fancy-regex = "0.14"
+tokio-util = "0.7"
+tokio-tungstenite = { version = "0.30", features = ["rustls-tls-webpki-roots"] }
+
+[dev-dependencies]
+tokio = { workspace = true }

@@ -1,0 +1,13 @@
+{
+  "width": 20,
+  "root": {
+    "type": "v-stack",
+    "gap": 1,
+    "children": [
+      { "type": "text", "text": "Hello, world! This wraps.", "paddingX": 0, "paddingY": 0 },
+      { "type": "text", "text": "Bold red", "paddingX": 0, "paddingY": 0, "style": { "fg": "#ff0000", "bold": true } },
+      { "type": "spacer", "lines": 1 },
+      { "type": "truncated-text", "text": "A very long single line of text that must truncate", "paddingX": 1, "paddingY": 0 }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+Heading 1                                                   
+                                                            
+Some bold, italic, both, strike, inline code, and link      
+(https://example.com).                                      
+                                                            
+- item one                                                  
+- item two                                                  
+    - nested item                                           
+                                                            
+1. first                                                    
+2. second                                                   
+                                                            
+│ quoted text here                                          
+                                                            
+```ts                                                       
+  const x = 1;                                              
+```                                                         
+                                                            
+────────────────────────────────────────────────────────────
+                                                            
+┌───────┬───────┐                                           
+│ Name  │ Value │                                           
+├───────┼───────┤                                           
+│ alpha │ 1     │                                           
+├───────┼───────┤                                           
+│ beta  │ 2     │                                           
+└───────┴───────┘                                           

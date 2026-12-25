@@ -1,0 +1,13 @@
+{
+	"width": 44,
+	"root": {
+		"type": "v-stack",
+		"gap": 0,
+		"children": [
+			{ "type": "latex", "text": "\\mathbb{C}^3 \\to \\mathbb{C}^3" },
+			{ "type": "latex", "text": "F_1 = -\\frac{1}{4x^2}." },
+			{ "type": "latex", "text": "\\sum_{i=1}^{n} i = \\frac{n(n+1)}{2}" },
+			{ "type": "latex", "text": "\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}" }
+		]
+	}
+}

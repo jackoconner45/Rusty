@@ -1,0 +1,17 @@
+[package]
+name = "rusty-tui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Terminal UI library and renderer for Rusty."
+repository.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+unicode-width = "0.2"
+unicode-segmentation = "1"
+unicode-general-category = "1"
+sha2 = "0.10"
+libc = "0.2"
+fancy-regex = "0.14"

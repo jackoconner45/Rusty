@@ -1,0 +1,84 @@
+{
+  "width": 36,
+  "root": {
+    "type": "v-stack",
+    "gap": 0,
+    "children": [
+      {
+        "type": "text",
+        "text": "bold",
+        "style": {
+          "bold": true
+        }
+      },
+      {
+        "type": "text",
+        "text": "dim",
+        "style": {
+          "dim": true
+        }
+      },
+      {
+        "type": "text",
+        "text": "italic",
+        "style": {
+          "italic": true
+        }
+      },
+      {
+        "type": "text",
+        "text": "underline",
+        "style": {
+          "underline": true
+        }
+      },
+      {
+        "type": "text",
+        "text": "strike",
+        "style": {
+          "strikethrough": true
+        }
+      },
+      {
+        "type": "text",
+        "text": "inverse",
+        "style": {
+          "inverse": true
+        }
+      },
+      {
+        "type": "text",
+        "text": "fg rgb",
+        "style": {
+          "fg": "#12ab34"
+        }
+      },
+      {
+        "type": "text",
+        "text": "bg rgb",
+        "style": {
+          "bg": "#334455"
+        }
+      },
+      {
+        "type": "text",
+        "text": "indexed",
+        "style": {
+          "fg": 196,
+          "bg": 235
+        }
+      },
+      {
+        "type": "text",
+        "text": "combined",
+        "style": {
+          "bold": true,
+          "italic": true,
+          "underline": true,
+          "fg": "#ff0000",
+          "bg": "#002200"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "width": 44,
+  "root": {
+    "type": "markdown",
+    "text": "## Code\n\n    indented code line\n    second line\n\n- [x] done task\n- [ ] open task\n\nParagraph with a very long line that must wrap at word boundaries cleanly for parity.\n"
+  }
+}

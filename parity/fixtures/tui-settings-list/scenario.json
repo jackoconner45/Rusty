@@ -1,0 +1,14 @@
+{
+	"width": 52,
+	"root": {
+		"type": "settings-list",
+		"items": [
+			{ "id": "model", "label": "Model", "description": "Model used for new sessions.", "currentValue": "claude-sonnet", "values": ["claude-sonnet", "gpt-5"] },
+			{ "id": "theme", "label": "Theme", "description": "Color theme for the interface.", "currentValue": "dark" },
+			{ "id": "auto", "label": "Auto compact", "description": "Compact the conversation automatically when context is low.", "currentValue": "on" },
+			{ "id": "telemetry", "label": "Telemetry", "description": "Share anonymous usage data.", "currentValue": "off" }
+		],
+		"maxVisible": 3,
+		"selected": "theme"
+	}
+}

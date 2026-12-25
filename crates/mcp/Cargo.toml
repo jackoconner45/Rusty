@@ -1,0 +1,31 @@
+[package]
+name = "rusty-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Archived pi MCP support; not wired into the Rusty product."
+repository.workspace = true
+
+[dependencies]
+rusty-schema = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+async-trait = { workspace = true }
+futures = { workspace = true }
+bytes = { workspace = true }
+tokio-util = { workspace = true }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "json", "gzip"] }
+url = "2"
+base64 = "0.22"
+sha2 = "0.10"
+rand = "0.9"
+regex = "1"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+nix = { version = "0.30", features = ["signal", "process"] }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["full", "test-util"] }

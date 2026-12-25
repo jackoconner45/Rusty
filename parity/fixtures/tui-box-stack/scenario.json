@@ -1,0 +1,26 @@
+{
+	"width": 50,
+	"root": {
+		"type": "v-stack",
+		"gap": 1,
+		"children": [
+			{
+				"type": "box",
+				"paddingX": 2,
+				"paddingY": 1,
+				"children": [
+					{ "type": "text", "text": "inside the box", "style": { "fg": "#00c000", "bold": true } }
+				]
+			},
+			{
+				"type": "h-stack",
+				"gap": 2,
+				"children": [
+					{ "type": "text", "text": "left" },
+					{ "type": "text", "text": "middle" },
+					{ "type": "text", "text": "right" }
+				]
+			}
+		]
+	}
+}

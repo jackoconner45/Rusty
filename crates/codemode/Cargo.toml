@@ -1,0 +1,19 @@
+[package]
+name = "rusty-codemode"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Archived pi codemode support; not wired into the Rusty product."
+repository.workspace = true
+
+[dependencies]
+rusty-schema = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { version = "0.7", features = ["rt"] }
+async-trait = "0.1"
+futures = { workspace = true }
+unicode-normalization = "0.1"
+rquickjs = { version = "0.9", features = ["futures", "macro"] }

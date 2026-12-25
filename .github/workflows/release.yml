@@ -1,0 +1,38 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            asset: rusty-linux-x86_64
+            binary: target/release/rusty
+          - os: macos-latest
+            asset: rusty-macos-aarch64
+            binary: target/release/rusty
+          - os: windows-latest
+            asset: rusty-windows-x86_64.exe
+            binary: target/release/rusty.exe
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Build release
+        run: cargo build --release --workspace
+      - name: Stage asset
+        shell: bash
+        run: cp "${{ matrix.binary }}" "${{ matrix.asset }}"
+      - name: Upload release asset
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ matrix.asset }}

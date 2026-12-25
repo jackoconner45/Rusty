@@ -1,0 +1,25 @@
+{
+  "role": "assistant",
+  "content": [
+    { "type": "thinking", "thinking": "Let me think.", "thinkingSignature": "sig-1" },
+    { "type": "text", "text": "Hello there." },
+    { "type": "toolCall", "id": "tool:1", "name": "read_file", "arguments": { "path": "a.txt", "lines": 10 } }
+  ],
+  "api": "anthropic-messages",
+  "provider": "anthropic",
+  "model": "claude-sonnet-4-5",
+  "responseModel": "claude-sonnet-4-5-20250929",
+  "responseId": "msg_123",
+  "usage": {
+    "input": 120,
+    "output": 34,
+    "cacheRead": 6,
+    "cacheWrite": 2,
+    "cacheWrite1h": 1,
+    "reasoning": 10,
+    "totalTokens": 172,
+    "cost": { "input": 0.00036, "output": 0.00051, "cacheRead": 0.0000018, "cacheWrite": 0.000009, "total": 0.0008808, "totalFromProvider": false }
+  },
+  "stopReason": "toolUse",
+  "timestamp": 1700000000000
+}

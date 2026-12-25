@@ -1,0 +1,44 @@
+[package]
+name = "rusty-coding-agent"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "The Rusty terminal coding agent: CLI, sessions, tools and interactive UI."
+repository.workspace = true
+
+[[bin]]
+name = "rusty"
+path = "src/main.rs"
+
+[dependencies]
+rusty-ai = { workspace = true }
+rusty-agent = { workspace = true }
+rusty-tui = { workspace = true }
+rusty-schema = { workspace = true }
+rusty-telemetry = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tokio-util = "0.7"
+futures = { workspace = true }
+async-trait = { workspace = true }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "json", "gzip"] }
+unicode-width = "0.2"
+unicode-segmentation = "1"
+unicode-normalization = "=0.1.26"
+libc = "0.2"
+ignore = "0.4"
+globset = "0.4"
+url = "2"
+indexmap = "2"
+regex = "1"
+rquickjs = { version = "=0.9.0", features = ["macro", "loader"] }
+similar = "2"
+base64 = "0.22"
+sha2 = "0.10"
+rand = "0.9"
+flate2 = "1.1.11"
+crc32fast = "1.5.6"
+semver = "1"
+image = { version = "=0.24.9", default-features = false, features = ["bmp", "gif", "jpeg", "png", "webp"] }

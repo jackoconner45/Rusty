@@ -1,0 +1,57 @@
+{
+	"mode": "alt",
+	"columns": 20,
+	"rows": 4,
+	"options": {
+		"copyOnSelect": false
+	},
+	"operations": [
+		{
+			"op": "set-layout-root",
+			"component": {
+				"type": "scroll-view",
+				"options": {
+					"follow": "end",
+					"primary": true,
+					"scrollbar": "always"
+				},
+				"child": {
+					"type": "text",
+					"text": "alpha one\nbeta two\ngamma three\ndelta four\necho five\nfoxtrot six",
+					"paddingX": 0,
+					"paddingY": 0
+				}
+			}
+		},
+		{
+			"op": "force-render"
+		},
+		{
+			"op": "key",
+			"data": "\u001b[<0;2;2M"
+		},
+		{
+			"op": "key",
+			"data": "\u001b[<32;8;3M"
+		},
+		{
+			"op": "key",
+			"data": "\u001b[<0;8;3m"
+		},
+		{
+			"op": "key",
+			"data": "\u001b[<0;19;1M"
+		},
+		{
+			"op": "key",
+			"data": "\u001b[<0;19;1m"
+		},
+		{
+			"op": "stop"
+		},
+		{
+			"op": "write",
+			"data": "\n"
+		}
+	]
+}

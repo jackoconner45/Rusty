@@ -1,0 +1,17 @@
+{
+	"width": 50,
+	"root": {
+		"type": "select-list",
+		"items": [
+			{ "value": "model", "label": "Change model", "description": "Pick a different model for this session" },
+			{ "value": "theme", "label": "Change theme", "description": "Select a color theme.\nSecond line of the description." },
+			{ "value": "session", "label": "Resume session with a very long label", "description": "Restore a previous session from disk" },
+			{ "value": "settings", "label": "Open settings", "description": "Edit settings" },
+			{ "value": "clear", "label": "Clear conversation", "description": "Delete messages in this session" },
+			{ "value": "quit", "label": "Quit", "description": "Exit rusty" }
+		],
+		"maxVisible": 4,
+		"selectedIndex": 2,
+		"layout": { "minPrimaryColumnWidth": 12, "maxPrimaryColumnWidth": 28 }
+	}
+}

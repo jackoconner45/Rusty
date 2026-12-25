@@ -1,0 +1,19 @@
+{
+	"mode": "terminal",
+	"columns": 32,
+	"rows": 8,
+	"operations": [
+		{ "op": "add", "id": "ed", "component": { "type": "editor", "text": "hello", "paddingX": 1, "terminalRows": 8, "focused": false } },
+		{ "op": "focus", "id": "ed" },
+		{ "op": "force-render" },
+		{ "op": "key", "data": "\u001b[D" },
+		{ "op": "key", "data": "X" },
+		{ "op": "key", "data": "\u007f" },
+		{ "op": "key", "data": "\u0001" },
+		{ "op": "key", "data": "Z" },
+		{ "op": "force-render" },
+		{ "op": "resize", "columns": 20, "rows": 6 },
+		{ "op": "force-render" },
+		{ "op": "stop" }
+	]
+}

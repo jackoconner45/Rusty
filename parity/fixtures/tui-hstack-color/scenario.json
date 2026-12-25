@@ -1,0 +1,38 @@
+{
+  "width": 30,
+  "root": {
+    "type": "h-stack",
+    "gap": 2,
+    "children": [
+      {
+        "type": "text",
+        "text": "RED",
+        "style": {
+          "fg": "#ff0000",
+          "bold": true
+        }
+      },
+      {
+        "type": "text",
+        "text": "GREEN",
+        "style": {
+          "fg": "#00ff00"
+        }
+      },
+      {
+        "type": "box",
+        "paddingX": 1,
+        "paddingY": 0,
+        "children": [
+          {
+            "type": "text",
+            "text": "BLUE",
+            "style": {
+              "fg": "#0000ff"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

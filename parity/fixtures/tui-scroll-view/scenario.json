@@ -1,0 +1,19 @@
+{
+	"width": 24,
+	"root": {
+		"type": "v-stack",
+		"gap": 0,
+		"children": [
+			{
+				"type": "scroll-view",
+				"options": { "scrollbar": "always", "primary": true, "follow": "end" },
+				"child": { "type": "text", "text": "alpha\nbeta longer line that wraps", "paddingX": 0, "paddingY": 0 }
+			},
+			{
+				"type": "scroll-view",
+				"options": { "scrollbar": "hidden" },
+				"child": { "type": "text", "text": "gamma delta", "paddingX": 0, "paddingY": 0 }
+			}
+		]
+	}
+}

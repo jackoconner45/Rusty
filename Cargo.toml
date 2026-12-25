@@ -1,0 +1,44 @@
+[workspace]
+resolver = "3"
+members = [
+	"crates/schema",
+	"crates/ai",
+	"crates/agent",
+	"crates/tui",
+	"crates/mcp",
+	"crates/codemode",
+	"crates/telemetry",
+	"crates/coding-agent",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/jackoconner45/Rusty"
+
+[workspace.dependencies]
+rusty-schema = { path = "crates/schema" }
+rusty-ai = { path = "crates/ai" }
+rusty-agent = { path = "crates/agent" }
+rusty-tui = { path = "crates/tui" }
+rusty-mcp = { path = "crates/mcp" }
+rusty-codemode = { path = "crates/codemode" }
+rusty-telemetry = { path = "crates/telemetry" }
+rusty-coding-agent = { path = "crates/coding-agent" }
+
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["full"] }
+tokio-util = { version = "0.7", features = ["rt"] }
+async-trait = "0.1"
+bytes = "1"
+futures = "0.3"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+[profile.test]
+debug = 0

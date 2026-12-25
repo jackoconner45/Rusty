@@ -1,0 +1,11 @@
+{
+  "width": 30,
+  "root": {
+    "type": "h-stack",
+    "gap": 2,
+    "children": [
+      { "type": "text", "text": "left", "paddingX": 0, "paddingY": 0, "style": { "bg": "#20242a", "fg": "#f8f9fa" } },
+      { "type": "text", "text": "right", "paddingX": 0, "paddingY": 0, "style": { "bold": true } }
+    ]
+  }
+}

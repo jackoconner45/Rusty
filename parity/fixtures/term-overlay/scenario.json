@@ -1,0 +1,38 @@
+{
+	"mode": "terminal",
+	"columns": 40,
+	"rows": 10,
+	"operations": [
+		{ "op": "add", "id": "base", "component": { "type": "text", "text": "line one\nline two\nline three\nline four\nline five\nline six\nline seven\nline eight", "paddingX": 0, "paddingY": 0 } },
+		{ "op": "force-render" },
+		{
+			"op": "overlay",
+			"id": "modal",
+			"component": {
+				"type": "box",
+				"paddingX": 1,
+				"paddingY": 1,
+				"children": [
+					{ "type": "text", "text": "Modal Title", "paddingX": 0, "paddingY": 0, "style": { "bold": true } },
+					{ "type": "text", "text": "Body text that wraps inside the overlay", "paddingX": 0, "paddingY": 0 }
+				]
+			},
+			"options": { "width": 24, "anchor": "center", "maxHeight": 6 }
+		},
+		{ "op": "force-render" },
+		{
+			"op": "overlay",
+			"id": "toast",
+			"component": { "type": "text", "text": "Saved", "paddingX": 1, "paddingY": 0, "style": { "fg": "#00ff00" } },
+			"options": { "width": 12, "anchor": "bottom-right", "offsetX": -1, "offsetY": -1, "nonCapturing": true }
+		},
+		{ "op": "force-render" },
+		{ "op": "overlay-hide", "id": "toast" },
+		{ "op": "force-render" },
+		{ "op": "overlay-set-hidden", "id": "modal", "hidden": true },
+		{ "op": "force-render" },
+		{ "op": "overlay-set-hidden", "id": "modal", "hidden": false },
+		{ "op": "force-render" },
+		{ "op": "stop" }
+	]
+}

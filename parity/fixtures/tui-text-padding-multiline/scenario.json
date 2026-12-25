@@ -1,0 +1,22 @@
+{
+  "width": 24,
+  "root": {
+    "type": "box",
+    "paddingX": 1,
+    "paddingY": 1,
+    "children": [
+      {
+        "type": "text",
+        "text": "alpha beta gamma delta",
+        "paddingX": 1,
+        "paddingY": 1
+      },
+      {
+        "type": "truncated-text",
+        "text": "this truncates long text",
+        "paddingX": 1,
+        "paddingY": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+	"width": 44,
+	"root": {
+		"type": "v-stack",
+		"gap": 1,
+		"children": [
+			{
+				"type": "select-list",
+				"items": [
+					{ "value": "settings", "label": "Open settings", "description": "Edit settings" },
+					{ "value": "session", "label": "Resume session", "description": "Restore a previous session" },
+					{ "value": "theme", "label": "Change theme", "description": "Pick a color theme" }
+				],
+				"maxVisible": 5,
+				"filter": "se",
+				"selectedIndex": 1,
+				"theme": {
+					"selectedPrefix": { "fg": "#00afff", "bold": true },
+					"selectedText": { "fg": "#ffd700", "bold": true },
+					"description": { "dim": true, "italic": true },
+					"scrollInfo": { "dim": true },
+					"noMatch": { "fg": "#ff5f5f" }
+				}
+			},
+			{
+				"type": "select-list",
+				"items": [{ "value": "only", "label": "Only item" }],
+				"maxVisible": 5,
+				"filter": "zzz",
+				"theme": { "noMatch": { "fg": "#ff5f5f", "bold": true } }
+			}
+		]
+	}
+}

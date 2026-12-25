@@ -1,0 +1,16 @@
+{
+	"mode": "terminal",
+	"columns": 40,
+	"rows": 10,
+	"operations": [
+		{ "op": "add", "id": "a", "component": { "type": "text", "text": "first frame", "style": { "bold": true } } },
+		{ "op": "force-render" },
+		{ "op": "add", "id": "b", "component": { "type": "text", "text": "second line" } },
+		{ "op": "force-render" },
+		{ "op": "resize", "columns": 20, "rows": 6 },
+		{ "op": "force-render" },
+		{ "op": "remove", "id": "a" },
+		{ "op": "force-render" },
+		{ "op": "stop" }
+	]
+}

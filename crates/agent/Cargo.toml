@@ -1,0 +1,27 @@
+[package]
+name = "rusty-agent"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Agent loop and tool protocol for Rusty."
+repository.workspace = true
+
+[dependencies]
+rusty-ai = { workspace = true }
+rusty-schema = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { version = "0.7", features = ["rt"] }
+futures = { workspace = true }
+async-trait = "0.1"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "json", "gzip"] }
+indexmap = "2"
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["full", "macros"] }
+serde_json = { workspace = true }
+async-trait = "0.1"
+tokio-util = { version = "0.7", features = ["rt"] }
+futures = { workspace = true }

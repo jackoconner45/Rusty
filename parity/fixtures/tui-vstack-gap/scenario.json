@@ -1,0 +1,25 @@
+{
+  "width": 20,
+  "root": {
+    "type": "v-stack",
+    "gap": 2,
+    "children": [
+      {
+        "type": "text",
+        "text": "one"
+      },
+      {
+        "type": "text",
+        "text": "two"
+      },
+      {
+        "type": "spacer",
+        "lines": 0.5
+      },
+      {
+        "type": "text",
+        "text": "three"
+      }
+    ]
+  }
+}

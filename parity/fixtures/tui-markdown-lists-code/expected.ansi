@@ -1,0 +1,12 @@
+Code                                        
+                                            
+```                                         
+  indented code line                        
+  second line                               
+```                                         
+                                            
+- [x] done task                             
+- [ ] open task                             
+                                            
+Paragraph with a very long line that must   
+wrap at word boundaries cleanly for parity. 

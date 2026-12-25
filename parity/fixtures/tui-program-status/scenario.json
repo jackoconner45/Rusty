@@ -1,0 +1,13 @@
+{
+	"width": 40,
+	"root": {
+		"type": "v-stack",
+		"gap": 0,
+		"children": [
+			{ "type": "program-status", "state": "working", "app": "rusty", "message": "thinking about the answer" },
+			{ "type": "program-status", "state": "blocked", "app": "rusty", "kind": "permission", "message": "Allow tool call?\nLine2" },
+			{ "type": "program-status", "state": "error", "app": "bad app", "message": "  padded  " },
+			{ "type": "program-status", "state": "clear" }
+		]
+	}
+}

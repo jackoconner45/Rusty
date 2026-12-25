@@ -1,0 +1,22 @@
+{
+	"width": 40,
+	"capabilities": { "images": "kitty", "trueColor": true, "hyperlinks": true },
+	"root": {
+		"type": "v-stack",
+		"gap": 0,
+		"children": [
+			{
+				"type": "image",
+				"data": "iVBORw0KGgoAAAANSUhEUgAAACgAAAAK",
+				"mimeType": "image/png",
+				"dimensions": { "widthPx": 40, "heightPx": 10 },
+				"imageId": 4242,
+				"maxWidthCells": 20,
+				"maxHeightCells": 6,
+				"filename": "photo.png",
+				"fallbackStyle": { "fg": "#ff00ff" }
+			},
+			{ "type": "text", "text": "after image", "paddingX": 0, "paddingY": 0 }
+		]
+	}
+}

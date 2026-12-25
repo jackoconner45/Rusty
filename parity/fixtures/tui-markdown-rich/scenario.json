@@ -1,0 +1,7 @@
+{
+  "width": 60,
+  "root": {
+    "type": "markdown",
+    "text": "# Heading 1\n\nSome **bold**, *italic*, ***both***, ~~strike~~, `inline code`, and [link](https://example.com).\n\n- item one\n- item two\n  - nested item\n\n1. first\n2. second\n\n> quoted text here\n\n```ts\nconst x = 1;\n```\n\n---\n\n| Name | Value |\n| --- | --- |\n| alpha | 1 |\n| beta | 2 |\n"
+  }
+}

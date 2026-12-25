@@ -1,0 +1,14 @@
+{
+	"width": 46,
+	"root": {
+		"type": "settings-list",
+		"items": [
+			{ "id": "model", "label": "Model", "description": "Model used for new sessions.", "currentValue": "claude-sonnet" },
+			{ "id": "theme", "label": "Theme", "description": "Color theme for the interface.", "currentValue": "dark" },
+			{ "id": "telemetry", "label": "Telemetry", "description": "Share anonymous usage data.", "currentValue": "off" }
+		],
+		"maxVisible": 3,
+		"enableSearch": true,
+		"keys": ["t", "h", "e"]
+	}
+}

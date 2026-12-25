@@ -1,0 +1,10 @@
+{
+	"width": 20,
+	"root": {
+		"type": "v-stack",
+		"children": [
+			{ "type": "truncated-text", "text": "this line is far too long to fit", "paddingX": 1, "paddingY": 1 },
+			{ "type": "truncated-text", "text": "short" }
+		]
+	}
+}

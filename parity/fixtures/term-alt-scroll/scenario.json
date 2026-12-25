@@ -1,0 +1,59 @@
+{
+	"mode": "alt",
+	"columns": 16,
+	"rows": 5,
+	"options": {
+		"wheelScrollLines": 1,
+		"copyOnSelect": false,
+		"scrollToEndIndicator": " \u2193 End ",
+		"scrollToEndIndicatorStyle": {
+			"inverse": true
+		}
+	},
+	"operations": [
+		{
+			"op": "set-layout-root",
+			"component": {
+				"type": "scroll-view",
+				"options": {
+					"follow": "end",
+					"primary": true,
+					"scrollbar": "always"
+				},
+				"child": {
+					"type": "text",
+					"text": "line 1\nline 2\nline 3\nline 4\nline 5\nline 6\nline 7\nline 8\nline 9\nline 10\nline 11\nline 12",
+					"paddingX": 0,
+					"paddingY": 0
+				}
+			}
+		},
+		{
+			"op": "force-render"
+		},
+		{
+			"op": "key",
+			"data": "\u001b[<64;1;1M"
+		},
+		{
+			"op": "key",
+			"data": "\u001b[<64;1;1M"
+		},
+		{
+			"op": "key",
+			"data": "\u001b[<64;5;1M"
+		},
+		{
+			"op": "resize",
+			"columns": 14,
+			"rows": 4
+		},
+		{
+			"op": "stop"
+		},
+		{
+			"op": "write",
+			"data": "\n"
+		}
+	]
+}

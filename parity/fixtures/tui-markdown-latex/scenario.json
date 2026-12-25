@@ -1,0 +1,7 @@
+{
+	"width": 48,
+	"root": {
+		"type": "markdown",
+		"text": "Inline math $x^2 + y^2 = z^2$ and $\\frac{a}{b}$.\n\nDisplay:\n\n$$\\sum_{i=1}^{n} i = \\frac{n(n+1)}{2}$$\n\n\\[\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}\\]\n"
+	}
+}

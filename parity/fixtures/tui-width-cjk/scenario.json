@@ -1,0 +1,11 @@
+{
+  "width": 12,
+  "root": {
+    "type": "v-stack",
+    "children": [
+      { "type": "text", "text": "日本語テキストです", "paddingX": 0, "paddingY": 0 },
+      { "type": "text", "text": "café → 日本 x\tz", "paddingX": 0, "paddingY": 0 },
+      { "type": "text", "text": "emoji 👩‍💻 ❤️ end", "paddingX": 0, "paddingY": 0 }
+    ]
+  }
+}
