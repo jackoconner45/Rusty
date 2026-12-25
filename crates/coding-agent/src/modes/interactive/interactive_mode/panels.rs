@@ -69,7 +69,11 @@ pub(super) fn format_crash_time(timestamp: &str) -> String {
 	};
 	let seconds = ms.div_euclid(1000) as libc::time_t;
 	let mut tm: libc::tm = unsafe { std::mem::zeroed() };
-	if unsafe { libc::localtime_r(&seconds, &mut tm) }.is_null() {
+	#[cfg(windows)]
+	let failed = unsafe { libc::localtime_s(&mut tm, &seconds) } != 0;
+	#[cfg(not(windows))]
+	let failed = unsafe { libc::localtime_r(&seconds, &mut tm) }.is_null();
+	if failed {
 		return timestamp.to_string();
 	}
 	let year = tm.tm_year + 1900;

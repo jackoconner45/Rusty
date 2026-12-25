@@ -1,5 +1,7 @@
 //! Port of `packages/coding-agent/src/utils/shell.ts`.
 
+#![allow(unsafe_code)]
+
 use std::path::Path;
 use std::process::{Command, Stdio};
 use std::sync::{Mutex, OnceLock};

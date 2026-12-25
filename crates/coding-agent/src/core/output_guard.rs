@@ -33,7 +33,7 @@ fn write_raw_stdout_chunk(text: &str) -> io::Result<()> {
 
 	let mut bytes = text.as_bytes();
 	while !bytes.is_empty() {
-		let written = unsafe { libc::write(fd, bytes.as_ptr().cast(), bytes.len()) };
+		let written = unsafe { libc::write(fd, bytes.as_ptr().cast(), bytes.len() as _) };
 		if written < 0 {
 			let error = io::Error::last_os_error();
 			match error.raw_os_error() {
