@@ -20,5 +20,6 @@ jobs:
         run: cargo clippy --workspace --all-targets -- -D warnings
       - name: Build
         run: cargo build --workspace
+      - uses: taiki-e/install-action@nextest
       - name: Test
-        run: cargo test --workspace
+        run: cargo nextest run --workspace
