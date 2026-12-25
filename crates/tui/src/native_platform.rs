@@ -4,6 +4,8 @@
 //! native platform helpers directly (Win32 console/VK state; macOS CoreGraphics key state), while
 //! clipboard operations are implemented by the coding-agent platform command paths.
 
+#![allow(unsafe_code)]
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum ModifierKey {
 	Shift,
